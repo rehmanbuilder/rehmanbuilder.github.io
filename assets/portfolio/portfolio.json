@@ -1,0 +1,7 @@
+{
+  "note": "Social carousel posts mirrored to website portfolio. Compressed WebP 540/810w q72, lazy-load, slides 2+ load only when shown. Add new entry per daily carousel; never add rejected/unapproved sets.",
+  "carousels": [
+    {"date":"2026-12-09","slug":"2026-12-09-house-interior-design","keyword":"house interior design","category":"interior","slides":5,"source":"files/carousel-20261209","published":"https://www.instagram.com/p/DgupJQAl08k/"},
+    {"date":"2026-12-04","slug":"2026-12-04-modern-house-front-elevation","keyword":"modern house front elevation design","category":"exterior","slides":5,"source":"hidden_files/carousel-exterior-20261204-v4/publish-jpg","published":"approved v4 set"}
+  ]
+}
