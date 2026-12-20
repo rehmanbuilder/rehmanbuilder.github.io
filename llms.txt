@@ -1,0 +1,8 @@
+# Rehman Builder
+> Architecture, house design, interiors and construction practice in Kot Addu, Punjab, Pakistan, established 1996 by Ar. Anis Ur Rehman. Design led by architect Hammad Ur Rehman (7 years at Rehman Builder). Phone/WhatsApp: +92 315 7977277. Office: Noor Shah Chowk, Kot Addu 34030, Pakistan. Hours: Sun-Thu and Sat 10:00-20:00, Friday closed.
+## Key pages
+- Home: https://rehmanbuilder.github.io/
+- House design in Pakistan: https://rehmanbuilder.github.io/house-design-pakistan/
+- House design in Kot Addu: https://rehmanbuilder.github.io/house-design-kot-addu/
+- Hammad Ur Rehman architect: https://rehmanbuilder.github.io/hammad-ur-rehman-architect/
+- Blog: https://rehmanbuilder.github.io/blog/
