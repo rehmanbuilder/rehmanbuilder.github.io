@@ -55,7 +55,30 @@ summary{font-family:Georgia,serif;font-size:1.12rem;font-weight:700;color:#17191
 .related a{padding:0;overflow:hidden}.related img{border-radius:0;width:100%;aspect-ratio:16/10;object-fit:cover}.related span{display:block;padding:.9rem 1rem}
 @media(max-width:720px){.timeline{grid-template-columns:1fr}.process{grid-template-columns:repeat(2,1fr)}article{padding-top:2rem}nav{gap:.7rem}}
 </style>
-<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png"><link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png"><meta name="application-name" content="Rehman Builder"></head>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png"><link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png"><meta name="application-name" content="Rehman Builder"><!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1645367820191739');
+fbq('track', 'PageView');
+document.addEventListener('click',function(e){
+  var a=e.target.closest?e.target.closest('a'):null;
+  if(!a||!a.href)return;
+  if(a.href.indexOf('wa.me/')>-1||a.href.indexOf('api.whatsapp.com')>-1){fbq('track','Lead',{content_name:'WhatsApp Click'});fbq('track','Contact',{content_name:'WhatsApp Click'});}
+  else if(a.href.indexOf('tel:')===0){fbq('track','Contact',{content_name:'Phone Click'});}
+});
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1645367820191739&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
 <body>
 <header><div class="wrap top"><a class="brand" href="/">REHMAN BUILDER</a>
 <nav><a href="/">Home</a><a href="/hammad-ur-rehman-architect/">Hammad Ur Rehman Architect</a><a href="/blog/">Blog</a><a href="/#services">Services</a><a href="/#portfolio">Portfolio</a><a href="/#contact">Contact</a></nav></div></header>

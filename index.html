@@ -377,7 +377,30 @@
 
       <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png"><link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png"><link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png"><meta name="application-name" content="Rehman Builder">
     <link rel="preload" as="image" href="assets/stage-1-960.webp" imagesrcset="assets/stage-1-960.webp 960w, assets/stage-1-1600.webp 1600w" imagesizes="100vw" fetchpriority="high" />
-  </head>
+  <!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1645367820191739');
+fbq('track', 'PageView');
+document.addEventListener('click',function(e){
+  var a=e.target.closest?e.target.closest('a'):null;
+  if(!a||!a.href)return;
+  if(a.href.indexOf('wa.me/')>-1||a.href.indexOf('api.whatsapp.com')>-1){fbq('track','Lead',{content_name:'WhatsApp Click'});fbq('track','Contact',{content_name:'WhatsApp Click'});}
+  else if(a.href.indexOf('tel:')===0){fbq('track','Contact',{content_name:'Phone Click'});}
+});
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1645367820191739&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</head>
   <body>
     <!-- Walkthrough background: crossfades through the home as you scroll -->
     <div class="stage" id="stage" aria-hidden="true">
